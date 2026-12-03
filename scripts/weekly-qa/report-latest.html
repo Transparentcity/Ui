@@ -1,0 +1,1022 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Transparent City QA: 63 metric issues across 11 cities</title><style>
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; color: #1a1a1a; max-width: 900px; margin: 0 auto; padding: 28px 20px; line-height: 1.5; }
+    h1 { font-size: 1.15rem; margin: 0 0 4px; }
+    h2 { font-size: 1rem; margin: 28px 0 8px; border-bottom: 1px solid #e5e7eb; padding-bottom: 5px; }
+    h3 { font-size: 0.9rem; margin: 18px 0 6px; color: #374151; text-transform: uppercase; letter-spacing: 0.04em; }
+    p, li { font-size: 0.875rem; margin: 5px 0; }
+    table { border-collapse: collapse; width: 100%; margin: 8px 0 18px; font-size: 0.825rem; }
+    th { background: #f3f4f6; text-align: left; padding: 6px 10px; font-weight: 600; border: 1px solid #e5e7eb; }
+    td { padding: 6px 10px; border: 1px solid #e5e7eb; vertical-align: top; }
+    tr:nth-child(even) td { background: #fafafa; }
+    a { color: #2563eb; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .pass { color: #16a34a; font-weight: 600; }
+    .fail { color: #dc2626; font-weight: 600; }
+    .note { font-size: 0.78rem; color: #6b7280; }
+    .summary { background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 6px; padding: 10px 14px; margin-bottom: 20px; font-size: 0.875rem; }
+  </style></head><body><h1>Transparent City QA: 63 metric issues across 11 cities</h1><div class="summary"><strong>Run:</strong> Thursday, December 3, 2026 at 7:03 AM PST &nbsp;|&nbsp; <strong>Cards checked:</strong> 284 &nbsp;|&nbsp; <strong>Failures:</strong> <span class="fail">63</span></div><h2>Passing cities</h2><p class="note">None — all cities had at least one issue.</p><h2>Failures</h2><h3>SF</h3><table><thead><tr><th>Metric</th><th>Failure type</th><th>On-page values</th></tr></thead><tbody><tr>
+          <td><a href="https://transparent.city/c/san-francisco/metrics/fire_ems_patient_deaths">💀 Fire/EMS Patient Deaths</a></td>
+          <td>No YTD comparison data returned by API</td>
+          <td class="note">API returned empty for this metric</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/san-francisco/metrics/sfo_total_landings">🛬 SFO Total Landings</a></td>
+          <td>Data lag exceeds normal range — possible stalled feed (122d lag, expected ≤96d)</td>
+          <td class="note">Metric ends: Aug 1, 2026 | City consensus: Dec 1, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/san-francisco/metrics/sfo_total_passengers">✈️ SFO Total Passengers</a></td>
+          <td>Data lag exceeds normal range — possible stalled feed (122d lag, expected ≤96d)</td>
+          <td class="note">Metric ends: Aug 1, 2026 | City consensus: Dec 1, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/san-francisco/metrics/sf_sole_source_contract_share">📊 Sole-Source Contract Share</a></td>
+          <td>Data lag exceeds normal range — possible stalled feed (54d lag, expected ≤35d)</td>
+          <td class="note">Metric ends: Oct 8, 2026 | City consensus: Dec 1, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/san-francisco/metrics/sustained_police_misconduct">⚖️ Sustained Police Misconduct</a></td>
+          <td>Data lag exceeds normal range — possible stalled feed (155d lag, expected ≤111d)</td>
+          <td class="note">Metric ends: Jun 29, 2026 | City consensus: Dec 1, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/san-francisco/metrics/sf_total_vendor_payments">💰 Total Vendor Payments</a></td>
+          <td>Data lag exceeds normal range — possible stalled feed (334d lag, expected ≤216d)</td>
+          <td class="note">Metric ends: Jan 1, 2026 | City consensus: Dec 1, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/san-francisco/metrics/sf_total_vendor_payments">💰 Total Vendor Payments</a></td>
+          <td>&quot;As of&quot; date is 336 days ago — possibly stale</td>
+          <td class="note">Last data point: Jan 1, 2026 | Run date: Dec 3, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/san-francisco/metrics/sf_vendor_payment_count">🧾 Vendor Payment Transactions</a></td>
+          <td>Data lag exceeds normal range — possible stalled feed (334d lag, expected ≤216d)</td>
+          <td class="note">Metric ends: Jan 1, 2026 | City consensus: Dec 1, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/san-francisco/metrics/sf_vendor_payment_count">🧾 Vendor Payment Transactions</a></td>
+          <td>&quot;As of&quot; date is 336 days ago — possibly stale</td>
+          <td class="note">Last data point: Jan 1, 2026 | Run date: Dec 3, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/san-francisco/metrics/overdose_related_911_calls">🚑 Overdose-Related 911 Calls</a></td>
+          <td>Data lag exceeds normal range — possible stalled feed (247d lag, expected ≤68d)</td>
+          <td class="note">Metric ends: Mar 29, 2026 | City consensus: Dec 1, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/san-francisco/metrics/overdose_related_911_calls">🚑 Overdose-Related 911 Calls</a></td>
+          <td>&quot;As of&quot; date is 249 days ago — possibly stale</td>
+          <td class="note">Last data point: Mar 29, 2026 | Run date: Dec 3, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/san-francisco/metrics/unintentional_drug_overdose_deaths">💀 Unintentional Drug Overdose Deaths</a></td>
+          <td>Data lag exceeds normal range — possible stalled feed (91d lag, expected ≤65d)</td>
+          <td class="note">Metric ends: Sep 1, 2026 | City consensus: Dec 1, 2026</td>
+        </tr></tbody></table><h3>Oakland</h3><table><thead><tr><th>Metric</th><th>Failure type</th><th>On-page values</th></tr></thead><tbody><tr>
+          <td><a href="https://transparent.city/c/oakland/metrics/oakland_pothole_closure_rate">🕳️ Pothole Closure Rate</a></td>
+          <td>Data lag exceeds normal range — possible stalled feed (89d lag, expected ≤37d)</td>
+          <td class="note">Metric ends: Sep 1, 2026 | City consensus: Nov 29, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/oakland/metrics/oakland_311_pothole_reports">🕳️ Pothole Reports (311)</a></td>
+          <td>Data lag exceeds normal range — possible stalled feed (71d lag, expected ≤19d)</td>
+          <td class="note">Metric ends: Sep 19, 2026 | City consensus: Nov 29, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/oakland/metrics/oakland_pothole_street_repair_311">🕳️ Pothole &amp; Street Repair Complaints (311)</a></td>
+          <td>Data lag exceeds normal range — possible stalled feed (71d lag, expected ≤19d)</td>
+          <td class="note">Metric ends: Sep 19, 2026 | City consensus: Nov 29, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/oakland/metrics/oakland_unexplained_death_incidents">💀 Unexplained Death Incidents</a></td>
+          <td>No YTD comparison data returned by API</td>
+          <td class="note">API returned empty for this metric</td>
+        </tr></tbody></table><h3>Chicago</h3><table><thead><tr><th>Metric</th><th>Failure type</th><th>On-page values</th></tr></thead><tbody><tr>
+          <td><a href="https://transparent.city/c/chicago/metrics/chicago_new_residential_construction_permits_filed">📋📥 New Residential Construction Permits Filed</a></td>
+          <td>Data lag detected (14d behind city consensus) — added to Appendix B</td>
+          <td class="note">Metric ends: Nov 18, 2026 | City consensus: Dec 2, 2026</td>
+        </tr></tbody></table><h3>Detroit</h3><table><thead><tr><th>Metric</th><th>Failure type</th><th>On-page values</th></tr></thead><tbody><tr>
+          <td><a href="https://transparent.city/c/detroit/metrics/detroit_demolition_permits">📋🔨 Demolition Permits Issued</a></td>
+          <td>Data lag detected (8d behind city consensus) — added to Appendix B</td>
+          <td class="note">Metric ends: Nov 24, 2026 | City consensus: Dec 2, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/detroit/metrics/detroit_residential_units_demolished">🏠🔨 Residential Units Demolished</a></td>
+          <td>Data lag exceeds normal range — possible stalled feed (92d lag, expected ≤13d)</td>
+          <td class="note">Metric ends: Sep 1, 2026 | City consensus: Dec 2, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/detroit/metrics/detroit_residential_units_demolished">🏠🔨 Residential Units Demolished</a></td>
+          <td>&quot;As of&quot; date is 93 days ago — possibly stale</td>
+          <td class="note">Last data point: Sep 1, 2026 | Run date: Dec 3, 2026</td>
+        </tr></tbody></table><h3>Denver</h3><table><thead><tr><th>Metric</th><th>Failure type</th><th>On-page values</th></tr></thead><tbody><tr>
+          <td><a href="https://transparent.city/c/denver/metrics/denver_311_service_requests">📞 311 Service Requests</a></td>
+          <td>Data lag detected (9d behind city consensus) — added to Appendix B</td>
+          <td class="note">Metric ends: Nov 21, 2026 | City consensus: Nov 30, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/denver/metrics/denver_311_abandoned_vehicle">🚗 Abandoned Vehicle Complaints (Denver)</a></td>
+          <td>Data lag detected (10d behind city consensus) — added to Appendix B</td>
+          <td class="note">Metric ends: Nov 20, 2026 | City consensus: Nov 30, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/denver/metrics/denver_311_graffiti">🎨 Graffiti Removal Requests (Denver)</a></td>
+          <td>Data lag detected (10d behind city consensus) — added to Appendix B</td>
+          <td class="note">Metric ends: Nov 20, 2026 | City consensus: Nov 30, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/denver/metrics/denver_pavement_lane_miles_treated">🛣️ Pavement Lane-Miles Treated</a></td>
+          <td>Data lag exceeds normal range — possible stalled feed (121d lag, expected ≤19d)</td>
+          <td class="note">Metric ends: Aug 1, 2026 | City consensus: Nov 30, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/denver/metrics/denver_pavement_lane_miles_treated">🛣️ Pavement Lane-Miles Treated</a></td>
+          <td>&quot;As of&quot; date is 124 days ago — possibly stale</td>
+          <td class="note">Last data point: Aug 1, 2026 | Run date: Dec 3, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/denver/metrics/denver_traffic_accidents">🚗 Traffic Accidents</a></td>
+          <td>No YTD comparison data returned by API</td>
+          <td class="note">API returned empty for this metric</td>
+        </tr></tbody></table><h3>Cincinnati</h3><table><thead><tr><th>Metric</th><th>Failure type</th><th>On-page values</th></tr></thead><tbody><tr>
+          <td><a href="https://transparent.city/c/cincinnati/metrics/cincinnati_avg_days_permit_new_residential_full_plan_review">⏱️ Avg Days to Permit — New Residential Construction (Full Plan Review)</a></td>
+          <td>Data lag detected (11d behind city consensus) — added to Appendix B</td>
+          <td class="note">Metric ends: Nov 20, 2026 | City consensus: Dec 1, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/cincinnati/metrics/cincinnati_intoxicated_person_calls">🍺 Intoxicated Person Police Calls</a></td>
+          <td>No YTD comparison data returned by API</td>
+          <td class="note">API returned empty for this metric</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/cincinnati/metrics/cincinnati_true_new_residential_construction_permits_filed">📋📥 New Residential Construction Permits Filed</a></td>
+          <td>Data lag detected (12d behind city consensus) — added to Appendix B</td>
+          <td class="note">Metric ends: Nov 19, 2026 | City consensus: Dec 1, 2026</td>
+        </tr></tbody></table><h3>NYC</h3><table><thead><tr><th>Metric</th><th>Failure type</th><th>On-page values</th></tr></thead><tbody><tr>
+          <td><a href="https://transparent.city/c/new-york-city/metrics/nyc_911_calls_for_service">📞 911 Calls for Service (NYPD)</a></td>
+          <td>Data lag detected (62d behind city consensus) — added to Appendix B</td>
+          <td class="note">Metric ends: Sep 30, 2026 | City consensus: Dec 1, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/new-york-city/metrics/nyc_business_license_registrations">🏢 Business License Registrations</a></td>
+          <td>Data lag detected (11d behind city consensus) — added to Appendix B</td>
+          <td class="note">Metric ends: Nov 20, 2026 | City consensus: Dec 1, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/new-york-city/metrics/nyc_drug_crime_arrests">💊 Drug Crime Arrests</a></td>
+          <td>Data lag detected (62d behind city consensus) — added to Appendix B</td>
+          <td class="note">Metric ends: Sep 30, 2026 | City consensus: Dec 1, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/new-york-city/metrics/nyc_drug_crime_complaints">💊 Drug Crime Complaints</a></td>
+          <td>Data lag detected (62d behind city consensus) — added to Appendix B</td>
+          <td class="note">Metric ends: Sep 30, 2026 | City consensus: Dec 1, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/new-york-city/metrics/nyc_homicide_arrests">🔪 Homicide Arrests</a></td>
+          <td>Missing current-year YTD value</td>
+          <td class="note">Current: No data | Prior: — | Window: Jan 1, 2026 – Dec 1, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/new-york-city/metrics/nyc_homicides">💀 Homicides</a></td>
+          <td>Data lag detected (62d behind city consensus) — added to Appendix B</td>
+          <td class="note">Metric ends: Sep 30, 2026 | City consensus: Dec 1, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/new-york-city/metrics/nyc_311_service_requests">🗽 NYC 311 Service Requests</a></td>
+          <td>Data lag exceeds normal range — possible stalled feed (239d lag, expected ≤60d)</td>
+          <td class="note">Metric ends: Apr 6, 2026 | City consensus: Dec 1, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/new-york-city/metrics/nyc_311_service_requests">🗽 NYC 311 Service Requests</a></td>
+          <td>&quot;As of&quot; date is 241 days ago — possibly stale</td>
+          <td class="note">Last data point: Apr 6, 2026 | Run date: Dec 3, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/new-york-city/metrics/nyc_traffic_fatalities">☠️ NYC Traffic Fatalities</a></td>
+          <td>Data lag detected (18d behind city consensus) — added to Appendix B</td>
+          <td class="note">Metric ends: Nov 13, 2026 | City consensus: Dec 1, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/new-york-city/metrics/nyc_nypd_arrests_ytd">👮 NYPD Arrests (YTD)</a></td>
+          <td>Data lag detected (62d behind city consensus) — added to Appendix B</td>
+          <td class="note">Metric ends: Sep 30, 2026 | City consensus: Dec 1, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/new-york-city/metrics/nyc_nypd_shooting_incidents">🔫 NYPD Shooting Incidents</a></td>
+          <td>Data lag detected (64d behind city consensus) — added to Appendix B</td>
+          <td class="note">Metric ends: Sep 28, 2026 | City consensus: Dec 1, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/new-york-city/metrics/nyc_priority_crime_arrests">⚠️ Priority Crime Arrests</a></td>
+          <td>Data lag detected (62d behind city consensus) — added to Appendix B</td>
+          <td class="note">Metric ends: Sep 30, 2026 | City consensus: Dec 1, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/new-york-city/metrics/nyc_property_crime_complaints">📦 Property Crime Complaints</a></td>
+          <td>Data lag detected (62d behind city consensus) — added to Appendix B</td>
+          <td class="note">Metric ends: Sep 30, 2026 | City consensus: Dec 1, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/new-york-city/metrics/nyc_violent_crime_arrests">🚨 Violent Crime Arrests</a></td>
+          <td>Data lag detected (62d behind city consensus) — added to Appendix B</td>
+          <td class="note">Metric ends: Sep 30, 2026 | City consensus: Dec 1, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/new-york-city/metrics/nyc_violent_crime_complaints">🚨 Violent Crime Complaints</a></td>
+          <td>Data lag detected (62d behind city consensus) — added to Appendix B</td>
+          <td class="note">Metric ends: Sep 30, 2026 | City consensus: Dec 1, 2026</td>
+        </tr></tbody></table><h3>Austin</h3><table><thead><tr><th>Metric</th><th>Failure type</th><th>On-page values</th></tr></thead><tbody><tr>
+          <td><a href="https://transparent.city/c/austin/metrics/austin_311_code_compliance">🏗️ Austin Code Compliance 311 Requests</a></td>
+          <td>Data lag exceeds normal range — possible stalled feed (142d lag, expected ≤13d)</td>
+          <td class="note">Metric ends: Jul 12, 2026 | City consensus: Dec 1, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/austin/metrics/austin_311_code_compliance">🏗️ Austin Code Compliance 311 Requests</a></td>
+          <td>&quot;As of&quot; date is 144 days ago — possibly stale</td>
+          <td class="note">Last data point: Jul 12, 2026 | Run date: Dec 3, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/austin/metrics/austin_noise_complaints_311">🔊 Noise Complaints (311)</a></td>
+          <td>Missing current-year YTD value</td>
+          <td class="note">Current: No data | Prior: 20,177 | Window: Jan 1, 2026 – Dec 3, 2026</td>
+        </tr></tbody></table><h3>Seattle</h3><table><thead><tr><th>Metric</th><th>Failure type</th><th>On-page values</th></tr></thead><tbody><tr>
+          <td><a href="https://transparent.city/c/seattle/metrics/seattle_business_license_registrations">🏢 Business License Registrations</a></td>
+          <td>Data lag exceeds normal range — possible stalled feed (189d lag, expected ≤25d)</td>
+          <td class="note">Metric ends: May 26, 2026 | City consensus: Dec 1, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/seattle/metrics/seattle_business_license_registrations">🏢 Business License Registrations</a></td>
+          <td>&quot;As of&quot; date is 191 days ago — possibly stale</td>
+          <td class="note">Last data point: May 26, 2026 | Run date: Dec 3, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/seattle/metrics/seattle_311_noise">🔊 Noise Complaints (Seattle)</a></td>
+          <td>No YTD comparison data returned by API</td>
+          <td class="note">API returned empty for this metric</td>
+        </tr></tbody></table><h3>Miami</h3><table><thead><tr><th>Metric</th><th>Failure type</th><th>On-page values</th></tr></thead><tbody><tr>
+          <td><a href="https://transparent.city/c/miami/metrics/miami_new_business_applications">🏢 New Business Applications</a></td>
+          <td>Data lag exceeds normal range — possible stalled feed (97d lag, expected ≤38d)</td>
+          <td class="note">Metric ends: Aug 26, 2026 | City consensus: Dec 1, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/miami/metrics/miami_new_business_applications">🏢 New Business Applications</a></td>
+          <td>&quot;As of&quot; date is 99 days ago — possibly stale</td>
+          <td class="note">Last data point: Aug 26, 2026 | Run date: Dec 3, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/miami/metrics/miami_new_business_applications_btr">🏢 New Business Applications (BTR)</a></td>
+          <td>Data lag exceeds normal range — possible stalled feed (97d lag, expected ≤38d)</td>
+          <td class="note">Metric ends: Aug 26, 2026 | City consensus: Dec 1, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/miami/metrics/miami_new_business_applications_btr">🏢 New Business Applications (BTR)</a></td>
+          <td>&quot;As of&quot; date is 99 days ago — possibly stale</td>
+          <td class="note">Last data point: Aug 26, 2026 | Run date: Dec 3, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/miami/metrics/miami_new_btr_applications">🏢 New Business Tax Receipt Applications</a></td>
+          <td>Data lag exceeds normal range — possible stalled feed (97d lag, expected ≤38d)</td>
+          <td class="note">Metric ends: Aug 26, 2026 | City consensus: Dec 1, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/miami/metrics/miami_new_btr_applications">🏢 New Business Tax Receipt Applications</a></td>
+          <td>&quot;As of&quot; date is 99 days ago — possibly stale</td>
+          <td class="note">Last data point: Aug 26, 2026 | Run date: Dec 3, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/miami/metrics/miami_new_business_tax_receipts">🏢 New Business Tax Receipts Issued</a></td>
+          <td>Data lag exceeds normal range — possible stalled feed (91d lag, expected ≤32d)</td>
+          <td class="note">Metric ends: Sep 1, 2026 | City consensus: Dec 1, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/miami/metrics/miami_new_business_tax_receipts">🏢 New Business Tax Receipts Issued</a></td>
+          <td>&quot;As of&quot; date is 93 days ago — possibly stale</td>
+          <td class="note">Last data point: Sep 1, 2026 | Run date: Dec 3, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/miami/metrics/miami_new_business_tax_receipts_issued">🏢 New Business Tax Receipts Issued</a></td>
+          <td>Data lag exceeds normal range — possible stalled feed (91d lag, expected ≤32d)</td>
+          <td class="note">Metric ends: Sep 1, 2026 | City consensus: Dec 1, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/miami/metrics/miami_new_business_tax_receipts_issued">🏢 New Business Tax Receipts Issued</a></td>
+          <td>&quot;As of&quot; date is 93 days ago — possibly stale</td>
+          <td class="note">Last data point: Sep 1, 2026 | Run date: Dec 3, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/miami/metrics/miami_new_commercial_construction_permits_filed">🏢 New Commercial Construction Permits Filed</a></td>
+          <td>Data lag exceeds normal range — possible stalled feed (70d lag, expected ≤53d)</td>
+          <td class="note">Metric ends: Sep 22, 2026 | City consensus: Dec 1, 2026</td>
+        </tr><tr>
+          <td><a href="https://transparent.city/c/miami/metrics/miami_serious_fatal_traffic_crashes_ksi">🚗 Serious &amp; Fatal Traffic Crashes (KSI)</a></td>
+          <td>Missing current-year YTD value</td>
+          <td class="note">Current: No data | Prior: 207 | Window: Jan 1, 2026 – Dec 3, 2026</td>
+        </tr></tbody></table><h3>Kansas City</h3><table><thead><tr><th>Metric</th><th>Failure type</th><th>On-page values</th></tr></thead><tbody><tr>
+          <td><a href="https://transparent.city/c/kansas-city/metrics/graffiti_removal_requests_311_kcmo">🎨 Graffiti Removal Requests (311)</a></td>
+          <td>Data lag detected (24d behind city consensus) — added to Appendix B</td>
+          <td class="note">Metric ends: Nov 6, 2026 | City consensus: Nov 30, 2026</td>
+        </tr></tbody></table><h2>Resolved items</h2><p><strong>Lagging feeds that have caught up:</strong></p><ul><li>SF — <a href="https://transparent.city/c/san-francisco/metrics/sf_days_to_permit_otc_commercial">⏱️ Avg Days to Permit — OTC Commercial (SF)</a></li><li>SF — <a href="https://transparent.city/c/san-francisco/metrics/sf_demolition_permits_issued">📋🔨 Demolition Permits Issued</a></li><li>SF — <a href="https://transparent.city/c/san-francisco/metrics/sf_new_residential_construction_permits_completed">📋🏁 New Residential Construction Permits Completed</a></li><li>SF — <a href="https://transparent.city/c/san-francisco/metrics/eviction_notices">📜 Eviction Notices</a></li><li>Detroit — <a href="https://transparent.city/c/detroit/metrics/detroit_homicides">💀 Homicides</a></li><li>Austin — <a href="https://transparent.city/c/austin/metrics/austin_new_commercial_construction_permits_filed">🏢 New Commercial Construction Permits Filed</a></li></ul><!--FACTCHECK_SECTION_START--><h2>Fact-check candidates</h2><p class="note">Three healthy (non-failing) metrics per city, selected at random this week for independent web-search verification — verdicts are filled in by the fact-check step.</p><table><thead><tr><th>City</th><th>Metric</th><th>Current YTD</th><th>Window</th><th>Verdict</th><th>Notes / sources</th></tr></thead><tbody><tr>
+      <td>SF</td>
+      <td><a href="https://transparent.city/c/san-francisco/metrics/pedestrian_collisions">🚶 Pedestrian Collisions</a></td>
+      <td>494</td>
+      <td>Jan 1, 2026 – Oct 31, 2026</td>
+      <td class="note"><span class="note">pending</span></td>
+      <td class="note"></td>
+    </tr><tr>
+      <td>SF</td>
+      <td><a href="https://transparent.city/c/san-francisco/metrics/sfpd_naloxone_deployments">❤️‍🩹 Narcan Overdose Reversals</a></td>
+      <td>136</td>
+      <td>Jan 1, 2026 – Nov 27, 2026</td>
+      <td class="note"><span class="note">pending</span></td>
+      <td class="note"></td>
+    </tr><tr>
+      <td>SF</td>
+      <td><a href="https://transparent.city/c/san-francisco/metrics/sf_311_sla_compliance_rate">📊 311 SLA Compliance Rate</a></td>
+      <td>89.47</td>
+      <td>Jan 1, 2026 – Dec 1, 2026</td>
+      <td class="note"><span class="note">pending</span></td>
+      <td class="note"></td>
+    </tr><tr>
+      <td>Oakland</td>
+      <td><a href="https://transparent.city/c/oakland/metrics/oakland_graffiti_311">🧽 Graffiti 311 Cases</a></td>
+      <td>2,680</td>
+      <td>Jan 1, 2026 – Nov 29, 2026</td>
+      <td class="note"><span class="note">pending</span></td>
+      <td class="note"></td>
+    </tr><tr>
+      <td>Oakland</td>
+      <td><a href="https://transparent.city/c/oakland/metrics/oakland_311_street_sidewalk">🚧 Street &amp; Sidewalk 311 Cases</a></td>
+      <td>3,854</td>
+      <td>Jan 1, 2026 – Nov 29, 2026</td>
+      <td class="note"><span class="note">pending</span></td>
+      <td class="note"></td>
+    </tr><tr>
+      <td>Oakland</td>
+      <td><a href="https://transparent.city/c/oakland/metrics/oak_pothole_closure_rate">🕳️ Pothole Closure Rate (Oakland)</a></td>
+      <td>32</td>
+      <td>Jan 1, 2026 – Nov 23, 2026</td>
+      <td class="note"><span class="note">pending</span></td>
+      <td class="note"></td>
+    </tr><tr>
+      <td>Chicago</td>
+      <td><a href="https://transparent.city/c/chicago/metrics/chicago_311_abandoned_vehicles">🚗 Abandoned Vehicle Complaints (Chicago)</a></td>
+      <td>49,388</td>
+      <td>Jan 1, 2026 – Dec 2, 2026</td>
+      <td class="note"><span class="note">pending</span></td>
+      <td class="note"></td>
+    </tr><tr>
+      <td>Chicago</td>
+      <td><a href="https://transparent.city/c/chicago/metrics/chicago_business_registrations">🏢 Business Registrations</a></td>
+      <td>25,523</td>
+      <td>Jan 1, 2026 – Dec 1, 2026</td>
+      <td class="note"><span class="note">pending</span></td>
+      <td class="note"></td>
+    </tr><tr>
+      <td>Chicago</td>
+      <td><a href="https://transparent.city/c/chicago/metrics/chicago_violent_crime_fbi_type_i">🚨 Violent Crime Incidents</a></td>
+      <td>25,277</td>
+      <td>Jan 1, 2026 – Nov 24, 2026</td>
+      <td class="note"><span class="note">pending</span></td>
+      <td class="note"></td>
+    </tr><tr>
+      <td>Detroit</td>
+      <td><a href="https://transparent.city/c/detroit/metrics/detroit_new_residential_housing_units_issued">🏠✅ New Residential Housing Units Issued</a></td>
+      <td>6,721</td>
+      <td>Jan 1, 2026 – Dec 1, 2026</td>
+      <td class="note"><span class="note">pending</span></td>
+      <td class="note"></td>
+    </tr><tr>
+      <td>Detroit</td>
+      <td><a href="https://transparent.city/c/detroit/metrics/detroit_new_residential_construction_permits_completed">📋🏁 New Residential Construction Permits Completed</a></td>
+      <td>84</td>
+      <td>Jan 1, 2026 – Nov 25, 2026</td>
+      <td class="note"><span class="note">pending</span></td>
+      <td class="note"></td>
+    </tr><tr>
+      <td>Detroit</td>
+      <td><a href="https://transparent.city/c/detroit/metrics/detroit_new_residential_construction_permits_filed">📋📥 New Residential Construction Permits Filed</a></td>
+      <td>364</td>
+      <td>Jan 1, 2026 – Nov 5, 2026</td>
+      <td class="note"><span class="note">pending</span></td>
+      <td class="note"></td>
+    </tr><tr>
+      <td>Denver</td>
+      <td><a href="https://transparent.city/c/denver/metrics/denver_burglary">🏠 Burglary</a></td>
+      <td>3,478</td>
+      <td>Jan 1, 2026 – Nov 30, 2026</td>
+      <td class="note"><span class="note">pending</span></td>
+      <td class="note"></td>
+    </tr><tr>
+      <td>Denver</td>
+      <td><a href="https://transparent.city/c/denver/metrics/denver_property_crime_incidents">📦 Property Crime Incidents</a></td>
+      <td>18,492</td>
+      <td>Jan 1, 2026 – Nov 30, 2026</td>
+      <td class="note"><span class="note">pending</span></td>
+      <td class="note"></td>
+    </tr><tr>
+      <td>Denver</td>
+      <td><a href="https://transparent.city/c/denver/metrics/denver_auto_theft">🚗 Auto Theft</a></td>
+      <td>3,843</td>
+      <td>Jan 1, 2026 – Nov 30, 2026</td>
+      <td class="note"><span class="note">pending</span></td>
+      <td class="note"></td>
+    </tr><tr>
+      <td>Cincinnati</td>
+      <td><a href="https://transparent.city/c/cincinnati/metrics/cincinnati_demolition_permits_issued">📋🔨 Demolition Permits Issued</a></td>
+      <td>99</td>
+      <td>Jan 1, 2026 – Nov 18, 2026</td>
+      <td class="note"><span class="note">pending</span></td>
+      <td class="note"></td>
+    </tr><tr>
+      <td>Cincinnati</td>
+      <td><a href="https://transparent.city/c/cincinnati/metrics/cincinnati_otc_permits_filed">🪟 Over-the-Counter (OTC) Permits Filed</a></td>
+      <td>8,622</td>
+      <td>Jan 1, 2026 – Nov 30, 2026</td>
+      <td class="note"><span class="note">pending</span></td>
+      <td class="note"></td>
+    </tr><tr>
+      <td>Cincinnati</td>
+      <td><a href="https://transparent.city/c/cincinnati/metrics/cincinnati_311_graffiti">🎨 Graffiti Removal Requests (Cincinnati)</a></td>
+      <td>704</td>
+      <td>Jan 1, 2026 – Dec 1, 2026</td>
+      <td class="note"><span class="note">pending</span></td>
+      <td class="note"></td>
+    </tr><tr>
+      <td>NYC</td>
+      <td><a href="https://transparent.city/c/new-york-city/metrics/nyc_evictions_executed">🏠 Evictions Executed</a></td>
+      <td>15,513</td>
+      <td>Jan 1, 2026 – Nov 27, 2026</td>
+      <td class="note"><span class="note">pending</span></td>
+      <td class="note"></td>
+    </tr><tr>
+      <td>NYC</td>
+      <td><a href="https://transparent.city/c/new-york-city/metrics/nyc_311_noise_street_sidewalk">🎵 NYC Street/Sidewalk Noise Complaints (311)</a></td>
+      <td>171,260</td>
+      <td>Jan 1, 2026 – Dec 2, 2026</td>
+      <td class="note"><span class="note">pending</span></td>
+      <td class="note"></td>
+    </tr><tr>
+      <td>NYC</td>
+      <td><a href="https://transparent.city/c/new-york-city/metrics/nyc_restaurant_inspections_total">🍽️ NYC Restaurant Inspections (Total)</a></td>
+      <td>22,808</td>
+      <td>Jan 1, 2026 – Nov 30, 2026</td>
+      <td class="note"><span class="note">pending</span></td>
+      <td class="note"></td>
+    </tr><tr>
+      <td>Austin</td>
+      <td><a href="https://transparent.city/c/austin/metrics/austin_otc_permits_filed">🪟 Over-the-Counter (OTC) Permits Filed</a></td>
+      <td>31,775</td>
+      <td>Jan 1, 2026 – Dec 1, 2026</td>
+      <td class="note"><span class="note">pending</span></td>
+      <td class="note"></td>
+    </tr><tr>
+      <td>Austin</td>
+      <td><a href="https://transparent.city/c/austin/metrics/austin_apd_911_calls">🚔 APD 911 Calls for Service</a></td>
+      <td>242,911</td>
+      <td>Jan 1, 2026 – Oct 31, 2026</td>
+      <td class="note"><span class="note">pending</span></td>
+      <td class="note"></td>
+    </tr><tr>
+      <td>Austin</td>
+      <td><a href="https://transparent.city/c/austin/metrics/austin_311_service_requests">📞 311 Service Requests</a></td>
+      <td>252,087</td>
+      <td>Jan 1, 2026 – Dec 1, 2026</td>
+      <td class="note"><span class="note">pending</span></td>
+      <td class="note"></td>
+    </tr><tr>
+      <td>Seattle</td>
+      <td><a href="https://transparent.city/c/seattle/metrics/seattle_311_graffiti">🎨 Graffiti Complaints (Seattle)</a></td>
+      <td>32,157</td>
+      <td>Jan 1, 2026 – Dec 1, 2026</td>
+      <td class="note"><span class="note">pending</span></td>
+      <td class="note"></td>
+    </tr><tr>
+      <td>Seattle</td>
+      <td><a href="https://transparent.city/c/seattle/metrics/seattle_property_crime_incidents">📦 Property Crime Incidents</a></td>
+      <td>30,819</td>
+      <td>Jan 1, 2026 – Dec 1, 2026</td>
+      <td class="note"><span class="note">pending</span></td>
+      <td class="note"></td>
+    </tr><tr>
+      <td>Seattle</td>
+      <td><a href="https://transparent.city/c/seattle/metrics/seattle_311_streetlight">💡 Streetlight Outage Complaints (Seattle)</a></td>
+      <td>4,644</td>
+      <td>Jan 1, 2026 – Dec 1, 2026</td>
+      <td class="note"><span class="note">pending</span></td>
+      <td class="note"></td>
+    </tr><tr>
+      <td>Miami</td>
+      <td><a href="https://transparent.city/c/miami/metrics/miami_new_residential_construction_permits_completed">📋✅ New Residential Construction Permits Completed</a></td>
+      <td>355</td>
+      <td>Jan 1, 2026 – Dec 1, 2026</td>
+      <td class="note"><span class="note">pending</span></td>
+      <td class="note"></td>
+    </tr><tr>
+      <td>Miami</td>
+      <td><a href="https://transparent.city/c/miami/metrics/miami_911_calls_for_service">📞 Miami Police Calls for Service</a></td>
+      <td>85,687</td>
+      <td>Jan 1, 2026 – Dec 2, 2026</td>
+      <td class="note"><span class="note">pending</span></td>
+      <td class="note"></td>
+    </tr><tr>
+      <td>Miami</td>
+      <td><a href="https://transparent.city/c/miami/metrics/miami_drug_crime_incidents">💊 Drug Crime Incidents</a></td>
+      <td>1,715</td>
+      <td>Jan 1, 2026 – Nov 30, 2026</td>
+      <td class="note"><span class="note">pending</span></td>
+      <td class="note"></td>
+    </tr><tr>
+      <td>Kansas City</td>
+      <td><a href="https://transparent.city/c/kansas-city/metrics/kc_homicides">💀 Homicides</a></td>
+      <td>120</td>
+      <td>Jan 1, 2026 – Nov 26, 2026</td>
+      <td class="note"><span class="note">pending</span></td>
+      <td class="note"></td>
+    </tr><tr>
+      <td>Kansas City</td>
+      <td><a href="https://transparent.city/c/kansas-city/metrics/kc_311_service_requests">📞 311 Service Requests</a></td>
+      <td>146,394</td>
+      <td>Jan 1, 2026 – Nov 30, 2026</td>
+      <td class="note"><span class="note">pending</span></td>
+      <td class="note"></td>
+    </tr><tr>
+      <td>Kansas City</td>
+      <td><a href="https://transparent.city/c/kansas-city/metrics/kcmo_noise_complaints_311">🔊 Noise Complaints (311)</a></td>
+      <td>1,038</td>
+      <td>Jan 1, 2026 – Nov 29, 2026</td>
+      <td class="note"><span class="note">pending</span></td>
+      <td class="note"></td>
+    </tr></tbody></table><!--FACTCHECK_SECTION_END--><h2>Appendix A: Known Data Outages</h2><table><thead><tr><th>City</th><th>Metric</th><th>Missing window</th><th>Reason</th><th>Added</th></tr></thead><tbody><tr>
+        <td>Oakland</td>
+        <td><a href="https://transparent.city/c/oakland/metrics/oakland_auto_burglary">🔓 Auto Burglary Reports</a></td>
+        <td>prior-year YTD</td>
+        <td>reason unconfirmed</td>
+        <td>2026-06-03</td>
+      </tr><tr>
+        <td>Oakland</td>
+        <td><a href="https://transparent.city/c/oakland/metrics/oakland_stolen_vehicles">🚗💨 Stolen Vehicle Reports</a></td>
+        <td>prior-year YTD</td>
+        <td>reason unconfirmed</td>
+        <td>2026-06-03</td>
+      </tr><tr>
+        <td>Detroit</td>
+        <td><a href="https://transparent.city/c/detroit/metrics/detroit_911_calls_police_serviced">📞 911 Calls (Police Serviced) — Detroit</a></td>
+        <td>prior-year YTD</td>
+        <td>reason unconfirmed</td>
+        <td>2026-06-03</td>
+      </tr><tr>
+        <td>Denver</td>
+        <td><a href="https://transparent.city/c/denver/metrics/denver_311_service_requests">📞 311 Service Requests</a></td>
+        <td>prior-year YTD</td>
+        <td>reason unconfirmed</td>
+        <td>2026-06-03</td>
+      </tr><tr>
+        <td>Denver</td>
+        <td><a href="https://transparent.city/c/denver/metrics/denver_pavement_lane_miles_treated">🛣️ Pavement Lane-Miles Treated</a></td>
+        <td>prior-year YTD</td>
+        <td>reason unconfirmed</td>
+        <td>2026-06-03</td>
+      </tr><tr>
+        <td>NYC</td>
+        <td><a href="https://transparent.city/c/new-york-city/metrics/nyc_nypd_arrests_ytd">👮 NYPD Arrests (YTD)</a></td>
+        <td>prior-year YTD</td>
+        <td>reason unconfirmed</td>
+        <td>2026-06-18</td>
+      </tr><tr>
+        <td>NYC</td>
+        <td><a href="https://transparent.city/c/new-york-city/metrics/nyc_homicide_arrests">🔪 Homicide Arrests</a></td>
+        <td>prior-year YTD</td>
+        <td>reason unconfirmed</td>
+        <td>2026-09-24</td>
+      </tr><tr>
+        <td>Denver</td>
+        <td><a href="https://transparent.city/c/denver/metrics/denver_311_abandoned_vehicle">🚗 Abandoned Vehicle Complaints (Denver)</a></td>
+        <td>prior-year YTD</td>
+        <td>reason unconfirmed</td>
+        <td>2026-10-01</td>
+      </tr><tr>
+        <td>Denver</td>
+        <td><a href="https://transparent.city/c/denver/metrics/denver_311_graffiti">🎨 Graffiti Removal Requests (Denver)</a></td>
+        <td>prior-year YTD</td>
+        <td>reason unconfirmed</td>
+        <td>2026-10-01</td>
+      </tr></tbody></table><h2>Appendix B: Known Data Lag</h2><table><thead><tr><th>City</th><th>Metric</th><th>Normal lag range (days)</th><th>Source</th><th>Added</th></tr></thead><tbody><tr>
+        <td>SF</td>
+        <td><a href="https://transparent.city/c/san-francisco/metrics/bicycle_collisions">🚴 Bicycle Collisions</a></td>
+        <td>90–98</td>
+        <td>unconfirmed</td>
+        <td>2026-06-03</td>
+      </tr><tr>
+        <td>SF</td>
+        <td><a href="https://transparent.city/c/san-francisco/metrics/sf_restaurant_permit_days">🍽️ Days to Permit a New Restaurant Opening</a></td>
+        <td>42–50</td>
+        <td>unconfirmed</td>
+        <td>2026-06-03</td>
+      </tr><tr>
+        <td>SF</td>
+        <td><a href="https://transparent.city/c/san-francisco/metrics/fatal_traffic_collisions">💀 Fatal Traffic Collisions</a></td>
+        <td>90–98</td>
+        <td>unconfirmed</td>
+        <td>2026-06-03</td>
+      </tr><tr>
+        <td>SF</td>
+        <td><a href="https://transparent.city/c/san-francisco/metrics/pedestrian_collisions">🚶 Pedestrian Collisions</a></td>
+        <td>90–98</td>
+        <td>unconfirmed</td>
+        <td>2026-06-03</td>
+      </tr><tr>
+        <td>SF</td>
+        <td><a href="https://transparent.city/c/san-francisco/metrics/sfo_total_landings">🛬 SFO Total Landings</a></td>
+        <td>88–96</td>
+        <td>unconfirmed</td>
+        <td>2026-06-03</td>
+      </tr><tr>
+        <td>SF</td>
+        <td><a href="https://transparent.city/c/san-francisco/metrics/sfo_total_passengers">✈️ SFO Total Passengers</a></td>
+        <td>88–96</td>
+        <td>unconfirmed</td>
+        <td>2026-06-03</td>
+      </tr><tr>
+        <td>SF</td>
+        <td><a href="https://transparent.city/c/san-francisco/metrics/traffic_collisions">🚗 Traffic Collisions</a></td>
+        <td>89–97</td>
+        <td>unconfirmed</td>
+        <td>2026-06-03</td>
+      </tr><tr>
+        <td>SF</td>
+        <td><a href="https://transparent.city/c/san-francisco/metrics/fire_fire_incidents_ytd_8">🔥 Fire Incidents</a></td>
+        <td>99–107</td>
+        <td>unconfirmed</td>
+        <td>2026-06-03</td>
+      </tr><tr>
+        <td>SF</td>
+        <td><a href="https://transparent.city/c/san-francisco/metrics/fatalities_fire_fatalities_ytd_9">🚒 Fire Fatalities</a></td>
+        <td>99–107</td>
+        <td>unconfirmed</td>
+        <td>2026-06-03</td>
+      </tr><tr>
+        <td>SF</td>
+        <td><a href="https://transparent.city/c/san-francisco/metrics/overdose_related_911_calls">🚑 Overdose-Related 911 Calls</a></td>
+        <td>60–68</td>
+        <td>unconfirmed</td>
+        <td>2026-06-03</td>
+      </tr><tr>
+        <td>SF</td>
+        <td><a href="https://transparent.city/c/san-francisco/metrics/unintentional_drug_overdose_deaths">💀 Unintentional Drug Overdose Deaths</a></td>
+        <td>57–65</td>
+        <td>unconfirmed</td>
+        <td>2026-06-03</td>
+      </tr><tr>
+        <td>SF</td>
+        <td><a href="https://transparent.city/c/san-francisco/metrics/public_safety_sfpd_drone_flights">🚁 SFPD Drone Flights</a></td>
+        <td>58–66</td>
+        <td>unconfirmed</td>
+        <td>2026-06-03</td>
+      </tr><tr>
+        <td>SF</td>
+        <td><a href="https://transparent.city/c/san-francisco/metrics/sf_new_residential_housing_units_completed">🏠🏁 New Residential Housing Units Completed</a></td>
+        <td>30–38</td>
+        <td>unconfirmed</td>
+        <td>2026-06-03</td>
+      </tr><tr>
+        <td>SF</td>
+        <td><a href="https://transparent.city/c/san-francisco/metrics/speed_camera_warnings_citations">⚠️ Speed Camera Warnings</a></td>
+        <td>58–66</td>
+        <td>unconfirmed</td>
+        <td>2026-06-03</td>
+      </tr><tr>
+        <td>SF</td>
+        <td><a href="https://transparent.city/c/san-francisco/metrics/speed_camera_citations">⚡ Speed Camera Citations</a></td>
+        <td>58–66</td>
+        <td>unconfirmed</td>
+        <td>2026-06-03</td>
+      </tr><tr>
+        <td>Detroit</td>
+        <td><a href="https://transparent.city/c/detroit/metrics/detroit_fire_incidents">🔥 Fire Incidents</a></td>
+        <td>15–23</td>
+        <td>unconfirmed</td>
+        <td>2026-06-03</td>
+      </tr><tr>
+        <td>Detroit</td>
+        <td><a href="https://transparent.city/c/detroit/metrics/detroit_new_residential_construction_permits_filed">📋📥 New Residential Construction Permits Filed</a></td>
+        <td>53–61</td>
+        <td>unconfirmed</td>
+        <td>2026-06-03</td>
+      </tr><tr>
+        <td>Detroit</td>
+        <td><a href="https://transparent.city/c/detroit/metrics/detroit_new_residential_units_completed">🏠🏁 New Residential Housing Units Completed</a></td>
+        <td>6–14</td>
+        <td>unconfirmed</td>
+        <td>2026-06-03</td>
+      </tr><tr>
+        <td>Denver</td>
+        <td><a href="https://transparent.city/c/denver/metrics/denver_homicides">🔫 Homicides</a></td>
+        <td>6–14</td>
+        <td>unconfirmed</td>
+        <td>2026-06-03</td>
+      </tr><tr>
+        <td>NYC</td>
+        <td><a href="https://transparent.city/c/new-york-city/metrics/nyc_311_service_requests">🗽 NYC 311 Service Requests</a></td>
+        <td>52–60</td>
+        <td>unconfirmed</td>
+        <td>2026-06-03</td>
+      </tr><tr>
+        <td>Austin</td>
+        <td><a href="https://transparent.city/c/austin/metrics/austin_apd_911_calls">🚔 APD 911 Calls for Service</a></td>
+        <td>28–36</td>
+        <td>unconfirmed</td>
+        <td>2026-06-03</td>
+      </tr><tr>
+        <td>SF</td>
+        <td><a href="https://transparent.city/c/san-francisco/metrics/sf_sole_source_contract_share">📊 Sole-Source Contract Share</a></td>
+        <td>27–35</td>
+        <td>unconfirmed</td>
+        <td>2026-06-04</td>
+      </tr><tr>
+        <td>SF</td>
+        <td><a href="https://transparent.city/c/san-francisco/metrics/sustained_police_misconduct">⚖️ Sustained Police Misconduct</a></td>
+        <td>103–111</td>
+        <td>unconfirmed</td>
+        <td>2026-06-18</td>
+      </tr><tr>
+        <td>Denver</td>
+        <td><a href="https://transparent.city/c/denver/metrics/denver_pavement_lane_miles_treated">🛣️ Pavement Lane-Miles Treated</a></td>
+        <td>11–19</td>
+        <td>unconfirmed</td>
+        <td>2026-06-18</td>
+      </tr><tr>
+        <td>Seattle</td>
+        <td><a href="https://transparent.city/c/seattle/metrics/seattle_business_license_registrations">🏢 Business License Registrations</a></td>
+        <td>17–25</td>
+        <td>unconfirmed</td>
+        <td>2026-06-18</td>
+      </tr><tr>
+        <td>Chicago</td>
+        <td><a href="https://transparent.city/c/chicago/metrics/chicago_new_residential_construction_permits_issued">📋✅ New Residential Construction Permits Issued</a></td>
+        <td>19–27</td>
+        <td>unconfirmed</td>
+        <td>2026-06-25</td>
+      </tr><tr>
+        <td>Detroit</td>
+        <td><a href="https://transparent.city/c/detroit/metrics/detroit_residential_units_demolished">🏠🔨 Residential Units Demolished</a></td>
+        <td>5–13</td>
+        <td>unconfirmed</td>
+        <td>2026-07-09</td>
+      </tr><tr>
+        <td>Cincinnati</td>
+        <td><a href="https://transparent.city/c/cincinnati/metrics/cincinnati_noise_complaints_311">🔊 Noise Complaints (311)</a></td>
+        <td>8–16</td>
+        <td>unconfirmed</td>
+        <td>2026-07-16</td>
+      </tr><tr>
+        <td>Austin</td>
+        <td><a href="https://transparent.city/c/austin/metrics/austin_311_code_compliance">🏗️ Austin Code Compliance 311 Requests</a></td>
+        <td>5–13</td>
+        <td>unconfirmed</td>
+        <td>2026-07-23</td>
+      </tr><tr>
+        <td>SF</td>
+        <td><a href="https://transparent.city/c/san-francisco/metrics/sf_total_vendor_payments">💰 Total Vendor Payments</a></td>
+        <td>208–216</td>
+        <td>unconfirmed</td>
+        <td>2026-08-20</td>
+      </tr><tr>
+        <td>SF</td>
+        <td><a href="https://transparent.city/c/san-francisco/metrics/sf_vendor_payment_count">🧾 Vendor Payment Transactions</a></td>
+        <td>208–216</td>
+        <td>unconfirmed</td>
+        <td>2026-08-20</td>
+      </tr><tr>
+        <td>Cincinnati</td>
+        <td><a href="https://transparent.city/c/cincinnati/metrics/cincinnati_traffic_crashes">🚗 Traffic Crashes</a></td>
+        <td>4–12</td>
+        <td>unconfirmed</td>
+        <td>2026-09-03</td>
+      </tr><tr>
+        <td>Miami</td>
+        <td><a href="https://transparent.city/c/miami/metrics/miami_new_commercial_construction_permits_filed">🏢 New Commercial Construction Permits Filed</a></td>
+        <td>45–53</td>
+        <td>unconfirmed</td>
+        <td>2026-09-10</td>
+      </tr><tr>
+        <td>Miami</td>
+        <td><a href="https://transparent.city/c/miami/metrics/miami_new_business_applications">🏢 New Business Applications</a></td>
+        <td>30–38</td>
+        <td>unconfirmed</td>
+        <td>2026-10-01</td>
+      </tr><tr>
+        <td>Miami</td>
+        <td><a href="https://transparent.city/c/miami/metrics/miami_new_business_applications_btr">🏢 New Business Applications (BTR)</a></td>
+        <td>30–38</td>
+        <td>unconfirmed</td>
+        <td>2026-10-01</td>
+      </tr><tr>
+        <td>Miami</td>
+        <td><a href="https://transparent.city/c/miami/metrics/miami_new_btr_applications">🏢 New Business Tax Receipt Applications</a></td>
+        <td>30–38</td>
+        <td>unconfirmed</td>
+        <td>2026-10-01</td>
+      </tr><tr>
+        <td>Miami</td>
+        <td><a href="https://transparent.city/c/miami/metrics/miami_new_business_tax_receipts_issued">🏢 New Business Tax Receipts Issued</a></td>
+        <td>24–32</td>
+        <td>unconfirmed</td>
+        <td>2026-10-01</td>
+      </tr><tr>
+        <td>Miami</td>
+        <td><a href="https://transparent.city/c/miami/metrics/miami_new_business_tax_receipts">🏢 New Business Tax Receipts Issued</a></td>
+        <td>24–32</td>
+        <td>unconfirmed</td>
+        <td>2026-10-01</td>
+      </tr><tr>
+        <td>Oakland</td>
+        <td><a href="https://transparent.city/c/oakland/metrics/oakland_homicides">💀 Homicides</a></td>
+        <td>10–18</td>
+        <td>unconfirmed</td>
+        <td>2026-10-08</td>
+      </tr><tr>
+        <td>Oakland</td>
+        <td><a href="https://transparent.city/c/oakland/metrics/oakland_pothole_closure_rate">🕳️ Pothole Closure Rate</a></td>
+        <td>29–37</td>
+        <td>unconfirmed</td>
+        <td>2026-10-08</td>
+      </tr><tr>
+        <td>Oakland</td>
+        <td><a href="https://transparent.city/c/oakland/metrics/oakland_311_pothole_reports">🕳️ Pothole Reports (311)</a></td>
+        <td>11–19</td>
+        <td>unconfirmed</td>
+        <td>2026-10-08</td>
+      </tr><tr>
+        <td>Oakland</td>
+        <td><a href="https://transparent.city/c/oakland/metrics/oakland_pothole_street_repair_311">🕳️ Pothole &amp; Street Repair Complaints (311)</a></td>
+        <td>11–19</td>
+        <td>unconfirmed</td>
+        <td>2026-10-08</td>
+      </tr><tr>
+        <td>Chicago</td>
+        <td><a href="https://transparent.city/c/chicago/metrics/chicago_drug_crime">💊 Drug Crime Incidents</a></td>
+        <td>5–13</td>
+        <td>unconfirmed</td>
+        <td>2026-10-08</td>
+      </tr><tr>
+        <td>Chicago</td>
+        <td><a href="https://transparent.city/c/chicago/metrics/chicago_homicides">💀 Homicides</a></td>
+        <td>5–13</td>
+        <td>unconfirmed</td>
+        <td>2026-10-08</td>
+      </tr><tr>
+        <td>Chicago</td>
+        <td><a href="https://transparent.city/c/chicago/metrics/chicago_property_crime_fbi_type_ii">📦 Property Crime Incidents</a></td>
+        <td>4–12</td>
+        <td>unconfirmed</td>
+        <td>2026-10-08</td>
+      </tr><tr>
+        <td>Chicago</td>
+        <td><a href="https://transparent.city/c/chicago/metrics/chicago_violent_crime_fbi_type_i">🚨 Violent Crime Incidents</a></td>
+        <td>4–12</td>
+        <td>unconfirmed</td>
+        <td>2026-10-08</td>
+      </tr><tr>
+        <td>Austin</td>
+        <td><a href="https://transparent.city/c/austin/metrics/austin_911_calls_ems_incidents">📞 911 Calls (EMS Incidents)</a></td>
+        <td>30–38</td>
+        <td>unconfirmed</td>
+        <td>2026-10-08</td>
+      </tr><tr>
+        <td>Austin</td>
+        <td><a href="https://transparent.city/c/austin/metrics/austin_traffic_crashes">🚗 Traffic Crashes</a></td>
+        <td>9–17</td>
+        <td>unconfirmed</td>
+        <td>2026-10-08</td>
+      </tr><tr>
+        <td>Miami</td>
+        <td><a href="https://transparent.city/c/miami/metrics/miami_new_residential_construction_permits_filed">📋📥 New Residential Construction Permits Filed</a></td>
+        <td>50–58</td>
+        <td>unconfirmed</td>
+        <td>2026-10-08</td>
+      </tr><tr>
+        <td>Cincinnati</td>
+        <td><a href="https://transparent.city/c/cincinnati/metrics/cincinnati_homicides">💀 Homicides</a></td>
+        <td>6–14</td>
+        <td>unconfirmed</td>
+        <td>2026-10-22</td>
+      </tr><tr>
+        <td>Seattle</td>
+        <td><a href="https://transparent.city/c/seattle/metrics/seattle_traffic_crashes">🚗 Traffic Crashes</a></td>
+        <td>11–19</td>
+        <td>unconfirmed</td>
+        <td>2026-10-22</td>
+      </tr><tr>
+        <td>Cincinnati</td>
+        <td><a href="https://transparent.city/c/cincinnati/metrics/cincinnati_homeless_welfare_check_calls">🏠 Homeless Shelter / Welfare Check Police Calls</a></td>
+        <td>4–12</td>
+        <td>unconfirmed</td>
+        <td>2026-10-29</td>
+      </tr><tr>
+        <td>Cincinnati</td>
+        <td><a href="https://transparent.city/c/cincinnati/metrics/cincinnati_mental_health_calls_nonviolent">🧠 Mental Health / Welfare Police Calls (Non-Violent)</a></td>
+        <td>4–12</td>
+        <td>unconfirmed</td>
+        <td>2026-10-29</td>
+      </tr><tr>
+        <td>Cincinnati</td>
+        <td><a href="https://transparent.city/c/cincinnati/metrics/cincinnati_new_residential_construction_permits_issued">📋✅ New Residential Construction Permits Issued</a></td>
+        <td>22–30</td>
+        <td>unconfirmed</td>
+        <td>2026-10-29</td>
+      </tr><tr>
+        <td>Cincinnati</td>
+        <td><a href="https://transparent.city/c/cincinnati/metrics/cincinnati_property_crime_incidents">📦 Property Crime Incidents</a></td>
+        <td>10–18</td>
+        <td>unconfirmed</td>
+        <td>2026-10-29</td>
+      </tr><tr>
+        <td>Cincinnati</td>
+        <td><a href="https://transparent.city/c/cincinnati/metrics/cincinnati_violent_crime_fbi_type1">🚨 Violent Crime Incidents</a></td>
+        <td>10–18</td>
+        <td>unconfirmed</td>
+        <td>2026-10-29</td>
+      </tr><tr>
+        <td>SF</td>
+        <td><a href="https://transparent.city/c/san-francisco/metrics/police_misconduct_allegations">🚔 Police Misconduct Allegations</a></td>
+        <td>7–15</td>
+        <td>unconfirmed</td>
+        <td>2026-11-05</td>
+      </tr><tr>
+        <td>Cincinnati</td>
+        <td><a href="https://transparent.city/c/cincinnati/metrics/cincinnati_demolition_permits_issued">📋🔨 Demolition Permits Issued</a></td>
+        <td>7–15</td>
+        <td>unconfirmed</td>
+        <td>2026-11-05</td>
+      </tr><tr>
+        <td>Chicago</td>
+        <td><a href="https://transparent.city/c/chicago/metrics/chicago_new_residential_construction_permits_filed">📋📥 New Residential Construction Permits Filed</a></td>
+        <td>10–18</td>
+        <td>unconfirmed</td>
+        <td>2026-12-03</td>
+      </tr><tr>
+        <td>Detroit</td>
+        <td><a href="https://transparent.city/c/detroit/metrics/detroit_demolition_permits">📋🔨 Demolition Permits Issued</a></td>
+        <td>4–12</td>
+        <td>unconfirmed</td>
+        <td>2026-12-03</td>
+      </tr><tr>
+        <td>Denver</td>
+        <td><a href="https://transparent.city/c/denver/metrics/denver_311_service_requests">📞 311 Service Requests</a></td>
+        <td>5–13</td>
+        <td>unconfirmed</td>
+        <td>2026-12-03</td>
+      </tr><tr>
+        <td>Denver</td>
+        <td><a href="https://transparent.city/c/denver/metrics/denver_311_abandoned_vehicle">🚗 Abandoned Vehicle Complaints (Denver)</a></td>
+        <td>6–14</td>
+        <td>unconfirmed</td>
+        <td>2026-12-03</td>
+      </tr><tr>
+        <td>Denver</td>
+        <td><a href="https://transparent.city/c/denver/metrics/denver_311_graffiti">🎨 Graffiti Removal Requests (Denver)</a></td>
+        <td>6–14</td>
+        <td>unconfirmed</td>
+        <td>2026-12-03</td>
+      </tr><tr>
+        <td>Cincinnati</td>
+        <td><a href="https://transparent.city/c/cincinnati/metrics/cincinnati_avg_days_permit_new_residential_full_plan_review">⏱️ Avg Days to Permit — New Residential Construction (Full Plan Review)</a></td>
+        <td>7–15</td>
+        <td>unconfirmed</td>
+        <td>2026-12-03</td>
+      </tr><tr>
+        <td>Cincinnati</td>
+        <td><a href="https://transparent.city/c/cincinnati/metrics/cincinnati_true_new_residential_construction_permits_filed">📋📥 New Residential Construction Permits Filed</a></td>
+        <td>8–16</td>
+        <td>unconfirmed</td>
+        <td>2026-12-03</td>
+      </tr><tr>
+        <td>NYC</td>
+        <td><a href="https://transparent.city/c/new-york-city/metrics/nyc_911_calls_for_service">📞 911 Calls for Service (NYPD)</a></td>
+        <td>58–66</td>
+        <td>unconfirmed</td>
+        <td>2026-12-03</td>
+      </tr><tr>
+        <td>NYC</td>
+        <td><a href="https://transparent.city/c/new-york-city/metrics/nyc_business_license_registrations">🏢 Business License Registrations</a></td>
+        <td>7–15</td>
+        <td>unconfirmed</td>
+        <td>2026-12-03</td>
+      </tr><tr>
+        <td>NYC</td>
+        <td><a href="https://transparent.city/c/new-york-city/metrics/nyc_drug_crime_arrests">💊 Drug Crime Arrests</a></td>
+        <td>58–66</td>
+        <td>unconfirmed</td>
+        <td>2026-12-03</td>
+      </tr><tr>
+        <td>NYC</td>
+        <td><a href="https://transparent.city/c/new-york-city/metrics/nyc_drug_crime_complaints">💊 Drug Crime Complaints</a></td>
+        <td>58–66</td>
+        <td>unconfirmed</td>
+        <td>2026-12-03</td>
+      </tr><tr>
+        <td>NYC</td>
+        <td><a href="https://transparent.city/c/new-york-city/metrics/nyc_homicides">💀 Homicides</a></td>
+        <td>58–66</td>
+        <td>unconfirmed</td>
+        <td>2026-12-03</td>
+      </tr><tr>
+        <td>NYC</td>
+        <td><a href="https://transparent.city/c/new-york-city/metrics/nyc_traffic_fatalities">☠️ NYC Traffic Fatalities</a></td>
+        <td>14–22</td>
+        <td>unconfirmed</td>
+        <td>2026-12-03</td>
+      </tr><tr>
+        <td>NYC</td>
+        <td><a href="https://transparent.city/c/new-york-city/metrics/nyc_nypd_arrests_ytd">👮 NYPD Arrests (YTD)</a></td>
+        <td>58–66</td>
+        <td>unconfirmed</td>
+        <td>2026-12-03</td>
+      </tr><tr>
+        <td>NYC</td>
+        <td><a href="https://transparent.city/c/new-york-city/metrics/nyc_nypd_shooting_incidents">🔫 NYPD Shooting Incidents</a></td>
+        <td>60–68</td>
+        <td>unconfirmed</td>
+        <td>2026-12-03</td>
+      </tr><tr>
+        <td>NYC</td>
+        <td><a href="https://transparent.city/c/new-york-city/metrics/nyc_priority_crime_arrests">⚠️ Priority Crime Arrests</a></td>
+        <td>58–66</td>
+        <td>unconfirmed</td>
+        <td>2026-12-03</td>
+      </tr><tr>
+        <td>NYC</td>
+        <td><a href="https://transparent.city/c/new-york-city/metrics/nyc_property_crime_complaints">📦 Property Crime Complaints</a></td>
+        <td>58–66</td>
+        <td>unconfirmed</td>
+        <td>2026-12-03</td>
+      </tr><tr>
+        <td>NYC</td>
+        <td><a href="https://transparent.city/c/new-york-city/metrics/nyc_violent_crime_arrests">🚨 Violent Crime Arrests</a></td>
+        <td>58–66</td>
+        <td>unconfirmed</td>
+        <td>2026-12-03</td>
+      </tr><tr>
+        <td>NYC</td>
+        <td><a href="https://transparent.city/c/new-york-city/metrics/nyc_violent_crime_complaints">🚨 Violent Crime Complaints</a></td>
+        <td>58–66</td>
+        <td>unconfirmed</td>
+        <td>2026-12-03</td>
+      </tr><tr>
+        <td>Kansas City</td>
+        <td><a href="https://transparent.city/c/kansas-city/metrics/graffiti_removal_requests_311_kcmo">🎨 Graffiti Removal Requests (311)</a></td>
+        <td>20–28</td>
+        <td>unconfirmed</td>
+        <td>2026-12-03</td>
+      </tr></tbody></table><p class="note" style="margin-top:32px">Generated by weekly-qa/index.mjs · Thursday, December 3, 2026 at 7:03 AM PST</p></body></html>

@@ -120,19 +120,6 @@
     },
     {
       "city": "SF",
-      "metricName": "📋🔨 Demolition Permits Issued",
-      "metricKey": "sf_demolition_permits_issued",
-      "metricId": 567,
-      "cardUrl": "https://transparent.city/c/san-francisco/metrics/sf_demolition_permits_issued",
-      "normalLagRange": [
-        13,
-        21
-      ],
-      "source": "unconfirmed",
-      "addedDate": "2026-06-03"
-    },
-    {
-      "city": "SF",
       "metricName": "💀 Fatal Traffic Collisions",
       "metricKey": "fatal_traffic_collisions",
       "metricId": 221,
@@ -535,32 +522,6 @@
       "addedDate": "2026-09-10"
     },
     {
-      "city": "SF",
-      "metricName": "⏱️ Avg Days to Permit — OTC Commercial (SF)",
-      "metricKey": "sf_days_to_permit_otc_commercial",
-      "metricId": 495,
-      "cardUrl": "https://transparent.city/c/san-francisco/metrics/sf_days_to_permit_otc_commercial",
-      "normalLagRange": [
-        23,
-        31
-      ],
-      "source": "unconfirmed",
-      "addedDate": "2026-10-01"
-    },
-    {
-      "city": "SF",
-      "metricName": "📜 Eviction Notices",
-      "metricKey": "eviction_notices",
-      "metricId": 115,
-      "cardUrl": "https://transparent.city/c/san-francisco/metrics/eviction_notices",
-      "normalLagRange": [
-        23,
-        31
-      ],
-      "source": "unconfirmed",
-      "addedDate": "2026-10-01"
-    },
-    {
       "city": "Miami",
       "metricName": "🏢 New Business Applications",
       "metricKey": "miami_new_business_applications",
@@ -769,19 +730,6 @@
       "addedDate": "2026-10-08"
     },
     {
-      "city": "Detroit",
-      "metricName": "💀 Homicides",
-      "metricKey": "detroit_homicides",
-      "metricId": 781,
-      "cardUrl": "https://transparent.city/c/detroit/metrics/detroit_homicides",
-      "normalLagRange": [
-        16,
-        24
-      ],
-      "source": "unconfirmed",
-      "addedDate": "2026-10-22"
-    },
-    {
       "city": "Cincinnati",
       "metricName": "💀 Homicides",
       "metricKey": "cincinnati_homicides",
@@ -790,19 +738,6 @@
       "normalLagRange": [
         6,
         14
-      ],
-      "source": "unconfirmed",
-      "addedDate": "2026-10-22"
-    },
-    {
-      "city": "Austin",
-      "metricName": "🏢 New Commercial Construction Permits Filed",
-      "metricKey": "austin_new_commercial_construction_permits_filed",
-      "metricId": 788,
-      "cardUrl": "https://transparent.city/c/austin/metrics/austin_new_commercial_construction_permits_filed",
-      "normalLagRange": [
-        15,
-        23
       ],
       "source": "unconfirmed",
       "addedDate": "2026-10-22"
@@ -819,19 +754,6 @@
       ],
       "source": "unconfirmed",
       "addedDate": "2026-10-22"
-    },
-    {
-      "city": "SF",
-      "metricName": "📋🏁 New Residential Construction Permits Completed",
-      "metricKey": "sf_new_residential_construction_permits_completed",
-      "metricId": 570,
-      "cardUrl": "https://transparent.city/c/san-francisco/metrics/sf_new_residential_construction_permits_completed",
-      "normalLagRange": [
-        10,
-        18
-      ],
-      "source": "unconfirmed",
-      "addedDate": "2026-10-29"
     },
     {
       "city": "Cincinnati",
@@ -923,7 +845,267 @@
       ],
       "source": "unconfirmed",
       "addedDate": "2026-11-05"
+    },
+    {
+      "city": "Chicago",
+      "metricName": "📋📥 New Residential Construction Permits Filed",
+      "metricKey": "chicago_new_residential_construction_permits_filed",
+      "metricId": 417,
+      "cardUrl": "https://transparent.city/c/chicago/metrics/chicago_new_residential_construction_permits_filed",
+      "normalLagRange": [
+        10,
+        18
+      ],
+      "source": "unconfirmed",
+      "addedDate": "2026-12-03"
+    },
+    {
+      "city": "Detroit",
+      "metricName": "📋🔨 Demolition Permits Issued",
+      "metricKey": "detroit_demolition_permits",
+      "metricId": 387,
+      "cardUrl": "https://transparent.city/c/detroit/metrics/detroit_demolition_permits",
+      "normalLagRange": [
+        4,
+        12
+      ],
+      "source": "unconfirmed",
+      "addedDate": "2026-12-03"
+    },
+    {
+      "city": "Denver",
+      "metricName": "📞 311 Service Requests",
+      "metricKey": "denver_311_service_requests",
+      "metricId": 293,
+      "cardUrl": "https://transparent.city/c/denver/metrics/denver_311_service_requests",
+      "normalLagRange": [
+        5,
+        13
+      ],
+      "source": "unconfirmed",
+      "addedDate": "2026-12-03"
+    },
+    {
+      "city": "Denver",
+      "metricName": "🚗 Abandoned Vehicle Complaints (Denver)",
+      "metricKey": "denver_311_abandoned_vehicle",
+      "metricId": 541,
+      "cardUrl": "https://transparent.city/c/denver/metrics/denver_311_abandoned_vehicle",
+      "normalLagRange": [
+        6,
+        14
+      ],
+      "source": "unconfirmed",
+      "addedDate": "2026-12-03"
+    },
+    {
+      "city": "Denver",
+      "metricName": "🎨 Graffiti Removal Requests (Denver)",
+      "metricKey": "denver_311_graffiti",
+      "metricId": 540,
+      "cardUrl": "https://transparent.city/c/denver/metrics/denver_311_graffiti",
+      "normalLagRange": [
+        6,
+        14
+      ],
+      "source": "unconfirmed",
+      "addedDate": "2026-12-03"
+    },
+    {
+      "city": "Cincinnati",
+      "metricName": "⏱️ Avg Days to Permit — New Residential Construction (Full Plan Review)",
+      "metricKey": "cincinnati_avg_days_permit_new_residential_full_plan_review",
+      "metricId": 615,
+      "cardUrl": "https://transparent.city/c/cincinnati/metrics/cincinnati_avg_days_permit_new_residential_full_plan_review",
+      "normalLagRange": [
+        7,
+        15
+      ],
+      "source": "unconfirmed",
+      "addedDate": "2026-12-03"
+    },
+    {
+      "city": "Cincinnati",
+      "metricName": "📋📥 New Residential Construction Permits Filed",
+      "metricKey": "cincinnati_true_new_residential_construction_permits_filed",
+      "metricId": 585,
+      "cardUrl": "https://transparent.city/c/cincinnati/metrics/cincinnati_true_new_residential_construction_permits_filed",
+      "normalLagRange": [
+        8,
+        16
+      ],
+      "source": "unconfirmed",
+      "addedDate": "2026-12-03"
+    },
+    {
+      "city": "NYC",
+      "metricName": "📞 911 Calls for Service (NYPD)",
+      "metricKey": "nyc_911_calls_for_service",
+      "metricId": 286,
+      "cardUrl": "https://transparent.city/c/new-york-city/metrics/nyc_911_calls_for_service",
+      "normalLagRange": [
+        58,
+        66
+      ],
+      "source": "unconfirmed",
+      "addedDate": "2026-12-03"
+    },
+    {
+      "city": "NYC",
+      "metricName": "🏢 Business License Registrations",
+      "metricKey": "nyc_business_license_registrations",
+      "metricId": 284,
+      "cardUrl": "https://transparent.city/c/new-york-city/metrics/nyc_business_license_registrations",
+      "normalLagRange": [
+        7,
+        15
+      ],
+      "source": "unconfirmed",
+      "addedDate": "2026-12-03"
+    },
+    {
+      "city": "NYC",
+      "metricName": "💊 Drug Crime Arrests",
+      "metricKey": "nyc_drug_crime_arrests",
+      "metricId": 290,
+      "cardUrl": "https://transparent.city/c/new-york-city/metrics/nyc_drug_crime_arrests",
+      "normalLagRange": [
+        58,
+        66
+      ],
+      "source": "unconfirmed",
+      "addedDate": "2026-12-03"
+    },
+    {
+      "city": "NYC",
+      "metricName": "💊 Drug Crime Complaints",
+      "metricKey": "nyc_drug_crime_complaints",
+      "metricId": 829,
+      "cardUrl": "https://transparent.city/c/new-york-city/metrics/nyc_drug_crime_complaints",
+      "normalLagRange": [
+        58,
+        66
+      ],
+      "source": "unconfirmed",
+      "addedDate": "2026-12-03"
+    },
+    {
+      "city": "NYC",
+      "metricName": "💀 Homicides",
+      "metricKey": "nyc_homicides",
+      "metricId": 808,
+      "cardUrl": "https://transparent.city/c/new-york-city/metrics/nyc_homicides",
+      "normalLagRange": [
+        58,
+        66
+      ],
+      "source": "unconfirmed",
+      "addedDate": "2026-12-03"
+    },
+    {
+      "city": "NYC",
+      "metricName": "☠️ NYC Traffic Fatalities",
+      "metricKey": "nyc_traffic_fatalities",
+      "metricId": 195,
+      "cardUrl": "https://transparent.city/c/new-york-city/metrics/nyc_traffic_fatalities",
+      "normalLagRange": [
+        14,
+        22
+      ],
+      "source": "unconfirmed",
+      "addedDate": "2026-12-03"
+    },
+    {
+      "city": "NYC",
+      "metricName": "👮 NYPD Arrests (YTD)",
+      "metricKey": "nyc_nypd_arrests_ytd",
+      "metricId": 558,
+      "cardUrl": "https://transparent.city/c/new-york-city/metrics/nyc_nypd_arrests_ytd",
+      "normalLagRange": [
+        58,
+        66
+      ],
+      "source": "unconfirmed",
+      "addedDate": "2026-12-03"
+    },
+    {
+      "city": "NYC",
+      "metricName": "🔫 NYPD Shooting Incidents",
+      "metricKey": "nyc_nypd_shooting_incidents",
+      "metricId": 555,
+      "cardUrl": "https://transparent.city/c/new-york-city/metrics/nyc_nypd_shooting_incidents",
+      "normalLagRange": [
+        60,
+        68
+      ],
+      "source": "unconfirmed",
+      "addedDate": "2026-12-03"
+    },
+    {
+      "city": "NYC",
+      "metricName": "⚠️ Priority Crime Arrests",
+      "metricKey": "nyc_priority_crime_arrests",
+      "metricId": 830,
+      "cardUrl": "https://transparent.city/c/new-york-city/metrics/nyc_priority_crime_arrests",
+      "normalLagRange": [
+        58,
+        66
+      ],
+      "source": "unconfirmed",
+      "addedDate": "2026-12-03"
+    },
+    {
+      "city": "NYC",
+      "metricName": "📦 Property Crime Complaints",
+      "metricKey": "nyc_property_crime_complaints",
+      "metricId": 57,
+      "cardUrl": "https://transparent.city/c/new-york-city/metrics/nyc_property_crime_complaints",
+      "normalLagRange": [
+        58,
+        66
+      ],
+      "source": "unconfirmed",
+      "addedDate": "2026-12-03"
+    },
+    {
+      "city": "NYC",
+      "metricName": "🚨 Violent Crime Arrests",
+      "metricKey": "nyc_violent_crime_arrests",
+      "metricId": 831,
+      "cardUrl": "https://transparent.city/c/new-york-city/metrics/nyc_violent_crime_arrests",
+      "normalLagRange": [
+        58,
+        66
+      ],
+      "source": "unconfirmed",
+      "addedDate": "2026-12-03"
+    },
+    {
+      "city": "NYC",
+      "metricName": "🚨 Violent Crime Complaints",
+      "metricKey": "nyc_violent_crime_complaints",
+      "metricId": 58,
+      "cardUrl": "https://transparent.city/c/new-york-city/metrics/nyc_violent_crime_complaints",
+      "normalLagRange": [
+        58,
+        66
+      ],
+      "source": "unconfirmed",
+      "addedDate": "2026-12-03"
+    },
+    {
+      "city": "Kansas City",
+      "metricName": "🎨 Graffiti Removal Requests (311)",
+      "metricKey": "graffiti_removal_requests_311_kcmo",
+      "metricId": 888,
+      "cardUrl": "https://transparent.city/c/kansas-city/metrics/graffiti_removal_requests_311_kcmo",
+      "normalLagRange": [
+        20,
+        28
+      ],
+      "source": "unconfirmed",
+      "addedDate": "2026-12-03"
     }
   ],
-  "lastRunDate": "2026-11-05"
+  "lastRunDate": "2026-12-03"
 }
